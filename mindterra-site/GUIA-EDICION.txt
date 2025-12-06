@@ -1,0 +1,338 @@
+✏️ GUÍA DE EDICIÓN RÁPIDA - MINDTERRA
+=====================================
+
+Aquí aprenderás a hacer cambios comunes en la web sin tocar código complejo.
+
+1️⃣ CAMBIAR COLORES PRINCIPALES
+================================
+
+Abre: assets/css/styles.css
+Busca la sección: :root { ... } (al inicio del archivo)
+
+Encuentra estas líneas:
+```css
+--primary-green: #2d5016;    /* Verde oscuro (títulos) */
+--accent-green: #6b9e3e;     /* Verde claro (botones) */
+--brown: #8b7355;            /* Marrón (detalles) */
+--bg-neutral: #f5f5f0;       /* Fondo beige */
+```
+
+Cambia los valores por tus colores preferidos.
+
+Ejemplos:
+├─ Verde más claro: #4CAF50
+├─ Azul profesional: #1976D2
+├─ Rojo moderno: #D32F2F
+└─ Púrpura: #7B1FA2
+
+Guarda con Ctrl+S y recarga el navegador (F5).
+
+─────────────────────────────────────────────────
+
+2️⃣ CAMBIAR TEXTO DE LA PÁGINA PRINCIPAL
+=========================================
+
+Abre: index.html
+
+Busca estas secciones y edita el texto:
+
+TITULOS PRINCIPALES:
+Busca: <h1>Tu bienestar integral en un solo lugar</h1>
+Cambia por tu texto
+
+SUBTÍTULO:
+Busca: <p>Psicología, coaching personal, nutrición y mindfulness...</p>
+Cambia por tu descripción
+
+SERVICIOS (cards):
+Busca: <h3>Psicología Online</h3>
+Cambia por el nombre de tu servicio
+
+Busca: <p>Sesiones de terapia psicológica con profesionales...</p>
+Cambia por la descripción
+
+Guarda y recarga.
+
+─────────────────────────────────────────────────
+
+3️⃣ CAMBIAR INFORMACIÓN DE CONTACTO
+===================================
+
+Abre: contact.html
+
+DIRECCIÓN:
+Busca: <p>Valencia, España</p>
+Cambia por tu dirección
+
+EMAIL:
+Busca: <a href="mailto:info@mindterra.com">info@mindterra.com</a>
+Cambia por tu email
+
+TELÉFONO:
+Busca: <a href="tel:+34600000000">+34 600 000 000</a>
+Cambia por tu teléfono
+
+HORARIO:
+Busca: <p>Lunes a Viernes: 9:00 - 20:00...</p>
+Cambia por tu horario
+
+─────────────────────────────────────────────────
+
+4️⃣ CAMBIAR PRECIOS
+===================
+
+Abre: pricing.html
+
+PLAN GRATUITO:
+Busca: <div class="price">0€</div>
+Cambia el número
+
+PLAN PREMIUM:
+Busca: <div class="price">30€<span>/mes</span></div>
+Cambia el número
+
+SESIONES:
+Busca: <div class="price">25€ / 30 min</div>
+Cambia por tu precio
+
+DESCRIPCIÓN DE PLANES:
+Busca: <li>✓ 2-3 sesiones individuales/mes (30 min)</li>
+Edita cada línea con tu información
+
+─────────────────────────────────────────────────
+
+5️⃣ CAMBIAR NOMBRE DE LA EMPRESA
+================================
+
+Para cambiar "MindTerra" por otro nombre:
+
+1. Abre cada archivo HTML (index, services, pricing, about, contact)
+2. Usa Ctrl+H (Buscar y Reemplazar)
+3. Busca: MindTerra
+4. Reemplaza por: TuNombre
+5. Click "Replace All"
+
+Archivos a cambiar:
+├─ index.html
+├─ services.html
+├─ pricing.html
+├─ about.html
+└─ contact.html
+
+También edita:
+├─ README.md
+├─ GUIA-RAPIDA.txt
+└─ title en cada página
+
+─────────────────────────────────────────────────
+
+6️⃣ AGREGAR UN NUEVO SERVICIO
+=============================
+
+Abre: services.html
+
+Busca esta sección (hacia el final):
+```html
+<article class="service-item">
+    <h2>🧘 Mindfulness y Talleres de Bienestar</h2>
+    <p><strong>Descripción:</strong> ...</p>
+    ...
+</article>
+```
+
+COPIA este bloque completo y PÉGALO justo antes del </div> final.
+
+Luego EDITA:
+- El emoji 🧘 
+- El título 
+- La descripción
+- Los detalles
+
+Guarda y listo.
+
+─────────────────────────────────────────────────
+
+7️⃣ AGREGAR UN NUEVO PLAN DE PRECIOS
+====================================
+
+Abre: pricing.html
+
+Busca esta sección (en medio de pricing-grid):
+```html
+<div class="pricing-card">
+    <div class="pricing-header">
+        <h2>Sesión Individual</h2>
+        <div class="price">25€ / 30 min</div>
+    </div>
+    ...
+</div>
+```
+
+COPIA este bloque y PÉGALO al final (antes del </div> de pricing-grid).
+
+EDITA:
+- El nombre del plan
+- El precio
+- Las características (líneas con <li>✓...</li>)
+
+OPCIONAL - Para destacarlo como el más popular:
+- Agrega la clase "featured" al div: <div class="pricing-card featured">
+- Agregale el badge: <div class="badge">Lo más vendido</div>
+
+─────────────────────────────────────────────────
+
+8️⃣ CAMBIAR EL LOGO
+===================
+
+OPCIÓN A: Usar PNG original
+1. Guarda tu imagen como: mindterra-logo.png
+2. Cópiala a: assets/img/mindterra-logo.png
+3. En cada HTML, cambia en el header:
+   De: <img src="assets/img/mindterra-logo.svg"...
+   A:  <img src="assets/img/mindterra-logo.png"...
+
+OPCIÓN B: Usar SVG personalizado
+1. Guarda tu SVG como: mindterra-logo.svg
+2. Cópialo a: assets/img/mindterra-logo.svg
+3. Ya está configurado por defecto
+
+OPCIÓN C: Usar un emoji o Unicode
+En el HTML, reemplaza:
+    <img src="assets/img/mindterra-logo.svg"...
+Por:
+    <span style="font-size:2rem;">🧠</span>
+
+─────────────────────────────────────────────────
+
+9️⃣ CAMBIAR TEXTOS DEL FOOTER
+==============================
+
+Abre: index.html (el footer está en todas las páginas)
+
+Busca la sección <footer class="site-footer">
+
+TEXTO DE EMPRESA:
+<h4>MindTerra</h4>
+<p>Tu plataforma de bienestar integral.</p>
+
+LINKS RÁPIDOS:
+<h4>Enlaces</h4>
+<ul>
+    <li><a href="...">...</a></li>
+</ul>
+
+DATOS DE CONTACTO:
+<h4>Contacto</h4>
+<p>Valencia, España</p>
+<p>info@mindterra.com</p>
+
+Cambia lo que necesites y guarda.
+
+─────────────────────────────────────────────────
+
+🔟 CAMBIAR ESTILOS DE BOTONES
+=============================
+
+Abre: assets/css/styles.css
+
+Busca: .btn-primary { ... }
+
+Ejemplo actual:
+```css
+.btn-primary {
+  background-color: var(--accent-green);
+  color: var(--white);
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-green);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(107, 158, 62, 0.3);
+}
+```
+
+PUEDES CAMBIAR:
+- background-color: cambiar color de fondo
+- color: cambiar color de texto
+- transform: cambiar efecto hover
+- border-radius: cambiar redondez
+
+Ejemplo:
+```css
+border-radius: 20px;  /* Más redondo */
+transform: scale(1.1); /* Crecer en hover */
+box-shadow: 0 10px 20px rgba(0,0,0,0.2); /* Sombra más grande */
+```
+
+─────────────────────────────────────────────────
+
+1️⃣1️⃣ CAMBIAR CONTENIDO ABOUT US
+================================
+
+Abre: about.html
+
+MISIÓN:
+<section class="about-section">
+    <h2>Nuestra Misión</h2>
+    <p>En MindTerra, creemos que el bienestar...</p>
+</section>
+
+VALORES:
+<div class="value-card">
+    <h3>🌱 Sostenibilidad</h3>
+    <p>Comprometidos con servidores sostenibles...</p>
+</div>
+
+Edita cada sección según necesites.
+
+─────────────────────────────────────────────────
+
+1️⃣2️⃣ ERRORES COMUNES AL EDITAR
+===============================
+
+❌ Romper etiquetas HTML:
+NO hagas: <h1>Tu título</h2>  ← Cierre diferente
+SÍ haz:   <h1>Tu título</h1>  ← Cierre igual
+
+❌ Olvidar comillas:
+NO hagas: <a href=index.html>Inicio</a>
+SÍ haz:   <a href="index.html">Inicio</a>
+
+❌ Cambiar clases CSS:
+NO hagas: <div class="btn btn-primary-nuevo">
+SÍ haz:   <div class="btn btn-primary">
+
+❌ No guardar:
+Siempre presiona Ctrl+S y recarga (F5) el navegador
+
+─────────────────────────────────────────────────
+
+1️⃣3️⃣ VALIDACIÓN RÁPIDA
+=======================
+
+Después de editar, verifica:
+1. ¿El archivo se guardó? (Ctrl+S)
+2. ¿Recargaste la página? (F5)
+3. ¿El texto cambió?
+4. ¿Los botones funcionan?
+5. ¿En móvil se ve bien?
+
+Si algo no funciona:
+- Verifica que cerraste bien las etiquetas
+- Recarga el navegador (Ctrl+Shift+R = purgar caché)
+- Usa F12 para ver la consola (errores JavaScript)
+
+─────────────────────────────────────────────────
+
+💡 TIPS FINALES
+===============
+
+1. Haz cambios de a uno por vez
+2. Siempre guarda (Ctrl+S)
+3. Recarga la página (F5)
+4. Usa Ctrl+Z para deshacer si algo sale mal
+5. Prueba en móvil (F12 → Device toolbar)
+6. Los cambios CSS afectan toda la web
+7. Los cambios HTML afectan solo esa página
+
+¡Ahora estás listo para personalizar tu web! 🚀

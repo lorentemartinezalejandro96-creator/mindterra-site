@@ -1,0 +1,213 @@
+🗺️ MAPA DEL SITIO MINDTERRA
+===========================
+
+INICIO (index.html)
+├── Header
+│   ├── Logo
+│   ├── Menú Principal
+│   │   ├── Inicio
+│   │   ├── Servicios
+│   │   ├── Precios
+│   │   ├── Nosotros
+│   │   └── Contacto (CTA)
+│   └── Menú Móvil (Hamburguesa)
+│
+├── Hero Section
+│   ├── Título Principal
+│   ├── Subtítulo
+│   └── CTA Button
+│
+├── Servicios Destacados (Grid 4x1)
+│   ├── Psicología
+│   ├── Coaching
+│   ├── Nutrición
+│   └── Mindfulness
+│
+├── Sección Híbrida
+│   ├── Online (Videollamada)
+│   └── Presencial (Valencia)
+│
+├── CTA Section
+│   ├── Texto
+│   └── Botón
+│
+└── Footer
+    ├── Info Empresa
+    ├── Enlaces
+    └── Contacto
+
+SERVICIOS (services.html)
+├── Encabezado
+├── Descripción intro
+│
+├── Servicio 1: Psicología
+│   ├── Descripción
+│   ├── Modalidades
+│   └── Duración
+│
+├── Servicio 2: Coaching
+├── Servicio 3: Nutrición
+├── Servicio 4: Mindfulness
+├── Servicio 5: Programas Empresariales
+│
+├── CTA Box
+└── Footer
+
+PRECIOS (pricing.html)
+├── Encabezado
+│
+├── Tarjetas de Precios (Grid)
+│   ├── Plan Gratuito (0€)
+│   ├── Plan Premium (30€/mes) ⭐ DESTACADO
+│   ├── Sesión Individual Online (25€)
+│   ├── Sesión Individual Presencial (40€)
+│   └── Planes Empresariales (100€+)
+│
+├── FAQ Section
+│   ├── ¿Puedo cambiar de plan?
+│   ├── ¿Hay período de prueba?
+│   └── ¿Incluye soporte?
+│
+├── CTA Box
+└── Footer
+
+NOSOTROS (about.html)
+├── Encabezado
+│
+├── Misión
+├── Visión y Valores
+│   ├── Sostenibilidad
+│   ├── Privacidad
+│   ├── Profesionalismo
+│   └── Empatía
+│
+├── ¿Por qué elegir MindTerra?
+├── Centro en Valencia
+├── Nuestro Equipo
+├── CTA Box
+└── Footer
+
+CONTACTO (contact.html)
+├── Encabezado
+│
+├── Sección de Contacto (2 columnas)
+│   │
+│   ├── Columna Izquierda: Info
+│   │   ├── Dirección
+│   │   ├── Email
+│   │   ├── Teléfono
+│   │   ├── Horario
+│   │   └── Redes Sociales
+│   │
+│   └── Columna Derecha: Formulario
+│       ├── Campo: Nombre
+│       ├── Campo: Email
+│       ├── Campo: Teléfono
+│       ├── Select: Servicio
+│       ├── TextArea: Mensaje
+│       ├── Checkbox: Privacidad
+│       └── Botón: Enviar
+│
+└── Footer
+
+ELEMENTOS COMUNES (en todas las páginas)
+════════════════════════════════════════
+
+Header
+├── Logo MindTerra (clickeable → inicio)
+├── Navegación
+│   ├── Inicio
+│   ├── Servicios
+│   ├── Precios
+│   ├── Nosotros
+│   └── Contacto (destacado en verde)
+├── Menú Móvil (oculto en desktop, visible en móvil <768px)
+└── Sticky (se queda en top al scroll)
+
+Footer
+├── Sección 1: Información de MindTerra
+├── Sección 2: Enlaces Rápidos
+├── Sección 3: Datos de Contacto
+└── Copyright & Política de Privacidad
+
+SISTEMA DE COLORES
+══════════════════
+
+🟢 Verde Primario: #2d5016
+   → Títulos H1, H2
+   → Textos importantes
+   → Acciones principales
+
+🟢 Verde Acento: #6b9e3e
+   → Botones principales
+   → Links en hover
+   → Highlights
+
+🟤 Marrón: #8b7355
+   → Detalles
+   → Bordes secundarios
+   → Iconos decorativos
+
+⚪ Blanco: #ffffff
+   → Fondo de cards
+   → Contraste
+
+⬜ Gris Neutro: #f5f5f0
+   → Fondo principal
+   → Secciones alternadas
+
+⚫ Texto Oscuro: #2b2b2b
+   → Texto principal
+
+BREAKPOINTS RESPONSIVOS
+══════════════════════
+
+📱 Móvil: < 480px
+   └── 1 columna, menú hamburguesa visible
+
+📱 Móvil+: 480px - 768px
+   └── 1-2 columnas, nav adaptada
+
+💻 Tablet: 768px - 1024px
+   └── 2 columnas, nav horizontal
+
+🖥️ Desktop: > 1024px
+   └── 4 columnas, diseño completo
+
+NAVEGACIÓN
+══════════
+
+Estructura de URLs:
+/                    → Inicio
+/services.html       → Servicios
+/pricing.html        → Precios
+/about.html          → Nosotros
+/contact.html        → Contacto
+
+Links de navegación:
+- Todas las páginas tienen header con nav completa
+- Todas las páginas tienen footer con enlaces
+- Logo en header = vuelve a inicio
+- Todos los enlaces internos funcionan
+
+INTERACTIVIDAD
+══════════════
+
+JavaScript:
+✓ Menú móvil toggle (click botón hamburguesa)
+✓ Cerrar menú al hacer click fuera
+✓ Cerrar menú al seleccionar un enlace
+✓ Validación formulario contacto
+✓ Mostrar mensajes de éxito/error
+✓ Animaciones fade-in al scroll
+
+CSS:
+✓ Hover effects en buttons
+✓ Hover effects en cards
+✓ Transiciones suaves
+✓ Transforms (scale, translateY)
+✓ Box shadows dinámicas
+
+---
+
+¡Mapa completo del sitio listo! 🗺️

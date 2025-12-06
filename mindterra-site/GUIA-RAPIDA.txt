@@ -1,0 +1,150 @@
+🎉 ¡TU SITIO WEB MINDTERRA ESTÁ LISTO!
+========================================
+
+📍 UBICACIÓN: C:\Users\AlexAccount\Desktop\mindterra-site
+
+🚀 CÓMO USAR
+============
+
+OPCIÓN 1: Abrir directamente (más fácil)
+----------------------------------------
+1. Ve a: C:\Users\AlexAccount\Desktop\mindterra-site
+2. Haz doble clic en: index.html
+3. ¡Listo! Tu navegador abrirá la página
+
+OPCIÓN 2: Con servidor web (si tienes Node.js)
+-----------------------------------------------
+1. Abre PowerShell
+2. Ejecuta:
+   cd "C:\Users\AlexAccount\Desktop\mindterra-site"
+   npx http-server
+
+3. Abre: http://localhost:8080 en el navegador
+
+OPCIÓN 3: Con Visual Studio Code
+---------------------------------
+1. Abre VS Code
+2. Abre la carpeta: C:\Users\AlexAccount\Desktop\mindterra-site
+3. Instala la extensión "Live Server"
+4. Click derecho en index.html > "Open with Live Server"
+
+📄 PÁGINAS DISPONIBLES
+=======================
+
+✅ index.html       → Página principal (hero, servicios, llamada a acción)
+✅ services.html    → Todos los servicios ofrecidos
+✅ pricing.html     → Tabla de precios y planes
+✅ about.html       → Sobre nosotros, misión, valores
+✅ contact.html     → Formulario de contacto + info de ubicación
+
+🎨 CARACTERÍSTICAS
+===================
+
+✓ Diseño profesional y moderno
+✓ Colores verdes, marrones y neutros (transmiten calma)
+✓ 100% responsivo (funciona en móvil, tablet, desktop)
+✓ Menú móvil desplegable
+✓ Formulario de contacto con validación
+✓ Animaciones suaves
+✓ Logo SVG profesional
+
+🔧 CÓMO PERSONALIZAR
+====================
+
+CAMBIAR COLORES:
+→ Abre: assets/css/styles.css
+→ Busca: :root { ... }
+→ Modifica los valores de color (ej: --primary-green: #2d5016;)
+
+CAMBIAR CONTENIDO:
+→ Abre cualquier archivo .html
+→ Edita el texto directamente
+→ Guarda el archivo
+
+CAMBIAR LOGO:
+→ Si tienes el PNG original del logo:
+  1. Copia mindterra-logo.png a: assets/img/
+  2. En cada HTML, cambia: mindterra-logo.svg → mindterra-logo.png
+  3. (O usa el SVG que ya está incluido)
+
+EDITAR INFORMACIÓN DE CONTACTO:
+→ Abre: contact.html
+→ Busca y reemplaza:
+  - info@mindterra.com
+  - +34 600 000 000
+  - Valencia, España
+
+📋 ESTRUCTURA DE CARPETAS
+==========================
+
+mindterra-site/
+├── index.html ........................ Inicio
+├── services.html ..................... Servicios
+├── pricing.html ...................... Precios
+├── about.html ........................ Nosotros
+├── contact.html ...................... Contacto
+├── README.md ......................... Documentación
+├── assets/
+│   ├── css/
+│   │   └── styles.css ............... Estilos (colores, layout, responsive)
+│   ├── js/
+│   │   └── script.js ................ Interactividad (menú, formulario)
+│   └── img/
+│       ├── mindterra-logo.svg ....... Logo (incluido)
+│       └── INSTRUCCIONES-LOGO.txt ... Cómo usar PNG
+
+💡 TIPS ÚTILES
+==============
+
+1. Para una mejor experiencia, abre con Firefox o Chrome
+2. Prueba la responsividad: F12 → Devtools → Device toolbar
+3. El formulario es ficticio (no envía realmente correos)
+4. Puedes agregar más páginas duplicando un archivo y renombrando
+5. Los enlaces internos funcionan automáticamente
+
+❓ PREGUNTAS FRECUENTES
+======================
+
+P: ¿Por qué no funciona el formulario?
+R: Es ficticios para el proyecto de simulación. Funciona sin servidor.
+
+P: ¿Cómo cambio el nombre de la empresa?
+R: Busca y reemplaza "MindTerra" en todos los archivos HTML.
+
+P: ¿Puedo agregar más servicios?
+R: Sí, edita services.html y agrega más <article class="service-item">
+
+P: ¿Cómo cambio el teléfono o email?
+R: En contact.html, busca el teléfono/email y cámbialo.
+
+P: ¿Necesito un servidor web para esto?
+R: No, funciona abriendo directamente el archivo HTML.
+
+📞 CONTENIDO DE MINDTERRA
+==========================
+
+SERVICIOS:
+• Psicología online y presencial
+• Coaching personal y profesional  
+• Asesoramiento nutricional
+• Mindfulness y talleres
+• Programas para empresas
+
+UBICACIÓN: Valencia, España
+EMAIL: info@mindterra.com
+TELÉFONO: +34 600 000 000
+
+PLANES DE PRECIOS:
+• Plan Gratuito: 0€
+• Plan Premium: 30€/mes
+• Sesión online: 25€/30 min
+• Sesión presencial: 40€/hora
+• Planes empresariales: Desde 100€/mes
+
+✨ ¡LISTO PARA USARLO EN TU PROYECTO DE SIMULACIÓN!
+====================================================
+
+El sitio está completamente funcional y listo para presentar.
+Puedes imprimirlo, capturar pantallas o compartir el enlace.
+
+¡Buena suerte con tu proyecto! 🚀

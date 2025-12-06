@@ -1,0 +1,31 @@
+📌 INSTRUCCIONES PARA USAR EL LOGO PNG ORIGINAL
+================================================
+
+La página web actualmente usa un logo SVG por defecto (mindterra-logo.svg).
+
+Si deseas usar la imagen PNG del logo que adjuntaste originalmente:
+
+1. Copia la imagen PNG del logo
+2. Pégala en esta carpeta: C:\Users\AlexAccount\Desktop\mindterra-site\assets\img\
+3. Renómbrala como: mindterra-logo.png
+4. Cambia las referencias en todos los HTML de .svg a .png
+
+CAMBIOS EN LOS ARCHIVOS HTML:
+============================
+
+En cada archivo HTML (index.html, services.html, pricing.html, about.html, contact.html),
+busca esta línea:
+
+    <img src="assets/img/mindterra-logo.svg" alt="MindTerra Logo" class="logo">
+
+Y cambia .svg por .png:
+
+    <img src="assets/img/mindterra-logo.png" alt="MindTerra Logo" class="logo">
+
+O puedes usar un script PowerShell para cambiarlos automáticamente:
+
+    (Get-Content C:\Users\AlexAccount\Desktop\mindterra-site\index.html) -replace 'mindterra-logo\.svg', 'mindterra-logo.png' | Set-Content C:\Users\AlexAccount\Desktop\mindterra-site\index.html
+
+Repite para services.html, pricing.html, about.html y contact.html
+
+✅ Alternativamente, el logo SVG ya generado funciona perfectamente.

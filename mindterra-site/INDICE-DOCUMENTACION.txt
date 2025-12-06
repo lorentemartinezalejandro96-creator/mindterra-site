@@ -1,0 +1,287 @@
+📚 ÍNDICE DE DOCUMENTACIÓN - MINDTERRA
+======================================
+
+Este archivo te ayuda a encontrar rápidamente lo que necesitas.
+
+INICIANDO (EMPIEZA AQUÍ)
+════════════════════════
+
+1️⃣ GUIA-RAPIDA.txt
+   └─ Instrucciones básicas para abrir la web
+   └─ Cómo personalizar el contenido
+   └─ Preguntas frecuentes
+   👉 LEE ESTO PRIMERO
+
+2️⃣ README.md
+   └─ Documentación técnica completa
+   └─ Cómo servir con Python/Node.js
+   └─ Estructura de archivos
+   └─ Características incluidas
+
+ENTENDIENDO EL PROYECTO
+═══════════════════════
+
+3️⃣ RESUMEN-PROYECTO.md
+   └─ Qué se incluyó
+   └─ Características del diseño
+   └─ Contenido de MindTerra
+   └─ Estadísticas del proyecto
+
+4️⃣ MAPA-SITIO.txt
+   └─ Estructura visual de todas las páginas
+   └─ Qué hay en cada sección
+   └─ Sistema de colores
+   └─ Breakpoints responsivos
+
+EDITANDO TU SITIO
+═════════════════════
+
+5️⃣ GUIA-EDICION.txt
+   └─ Cómo cambiar colores
+   └─ Cómo cambiar textos
+   └─ Cómo cambiar precios
+   └─ Cómo agregar servicios
+   └─ Cómo cambiar información de contacto
+   └─ Errores comunes
+   👉 LÉELO PARA PERSONALIZAR
+
+6️⃣ INSTRUCCIONES-LOGO.txt
+   └─ Cómo reemplazar logo SVG con PNG
+   └─ Comandos PowerShell automáticos
+
+VERIFICACIÓN
+════════════════════════
+
+7️⃣ CHECKLIST-VERIFICACION.txt
+   └─ Lista completa de características
+   └─ Qué verificar antes de presentar
+   └─ Pruebas sugeridas
+   👉 REVISA ESTO ANTES DE ENTREGAR
+
+ARCHIVOS HTML (EL SITIO WEB)
+═════════════════════════════
+
+INDEX (Inicio)
+└─ index.html
+   ├─ Hero section
+   ├─ Servicios destacados (4)
+   ├─ Sección híbrida (online/presencial)
+   ├─ Llamada a acción
+   └─ Footer
+
+SERVICIOS
+└─ services.html
+   ├─ Psicología
+   ├─ Coaching
+   ├─ Nutrición
+   ├─ Mindfulness
+   ├─ Programas empresariales
+   └─ CTA
+
+PRECIOS
+└─ pricing.html
+   ├─ Plan Gratuito (0€)
+   ├─ Plan Premium (30€/mes) ⭐
+   ├─ Sesión Online (25€)
+   ├─ Sesión Presencial (40€)
+   ├─ Planes Empresariales (100€+)
+   ├─ FAQ
+   └─ CTA
+
+NOSOTROS
+└─ about.html
+   ├─ Misión
+   ├─ Visión y valores
+   ├─ Beneficios
+   ├─ Centro en Valencia
+   ├─ Equipo
+   └─ CTA
+
+CONTACTO
+└─ contact.html
+   ├─ Información de contacto
+   ├─ Email
+   ├─ Teléfono
+   ├─ Horario
+   ├─ Redes sociales
+   ├─ Formulario
+   └─ Validación
+
+ARCHIVOS DE ESTILO Y SCRIPTS
+════════════════════════════
+
+CSS
+└─ assets/css/styles.css
+   ├─ Variables de color
+   ├─ Estilos base
+   ├─ Header y navegación
+   ├─ Hero section
+   ├─ Cards y grids
+   ├─ Formularios
+   ├─ Footer
+   ├─ Responsive design (4 breakpoints)
+   └─ 650+ líneas de CSS
+
+JAVASCRIPT
+└─ assets/js/script.js
+   ├─ Toggle menú móvil
+   ├─ Validación de formulario
+   ├─ Smooth scroll
+   ├─ Animaciones fade-in
+   └─ 100+ líneas de JavaScript
+
+IMÁGENES Y MULTIMEDIA
+═════════════════════
+
+LOGO
+└─ assets/img/mindterra-logo.svg
+   └─ Logo profesional MindTerra (creado)
+   └─ O puedes usar tu PNG personal
+
+ESTRUCTURA DE CARPETAS
+═════════════════════════
+
+mindterra-site/
+├── 📄 Documentos de ayuda
+│   ├─ README.md ........................ Doc. técnica
+│   ├─ GUIA-RAPIDA.txt ................. Empieza aquí
+│   ├─ GUIA-EDICION.txt ................ Cómo editar
+│   ├─ RESUMEN-PROYECTO.md ............ Resumen ejecutivo
+│   ├─ MAPA-SITIO.txt .................. Estructura
+│   ├─ CHECKLIST-VERIFICACION.txt ..... Antes de entregar
+│   ├─ INDICE-DOCUMENTACION.txt ....... Este archivo
+│   └─ INSTRUCCIONES-LOGO.txt ......... Usar PNG
+│
+├── 🌐 Páginas web (HTML)
+│   ├─ index.html ..................... Inicio
+│   ├─ services.html .................. Servicios
+│   ├─ pricing.html ................... Precios
+│   ├─ about.html ..................... Nosotros
+│   └─ contact.html ................... Contacto
+│
+└── 🎨 Recursos
+    └─ assets/
+        ├─ css/
+        │   └─ styles.css ............ Estilos
+        ├─ js/
+        │   └─ script.js ............ Interactividad
+        └─ img/
+            ├─ mindterra-logo.svg .. Logo
+            └─ INSTRUCCIONES-LOGO.txt
+
+FLUJO RECOMENDADO DE LECTURA
+════════════════════════════════
+
+USUARIO NUEVO:
+1. Lee GUIA-RAPIDA.txt (2 minutos)
+2. Abre index.html en navegador
+3. Explora todas las páginas (5 minutos)
+
+PARA PERSONALIZAR:
+1. Lee GUIA-EDICION.txt
+2. Elige qué cambiar
+3. Edita el archivo correspondiente
+4. Guarda (Ctrl+S) y recarga (F5)
+
+PARA ENTENDER LA TÉCNICA:
+1. Lee README.md
+2. Abre assets/css/styles.css
+3. Abre assets/js/script.js
+4. Lee MAPA-SITIO.txt para estructura
+
+ANTES DE PRESENTAR:
+1. Lee CHECKLIST-VERIFICACION.txt
+2. Realiza todas las verificaciones
+3. Prueba en navegadores diferentes
+4. Verifica en móvil
+
+BÚSQUEDA RÁPIDA POR TEMA
+════════════════════════════
+
+¿Cómo cambio el color?
+→ GUIA-EDICION.txt, sección 1
+
+¿Cómo agrego un nuevo servicio?
+→ GUIA-EDICION.txt, sección 6
+
+¿Cómo cambio precios?
+→ GUIA-EDICION.txt, sección 4
+
+¿Cómo cambio el nombre de la empresa?
+→ GUIA-EDICION.txt, sección 5
+
+¿Cómo sirvo el sitio localmente?
+→ README.md, sección "Cómo usar"
+
+¿Cuál es la estructura completa?
+→ MAPA-SITIO.txt
+
+¿Qué verificar antes de entregar?
+→ CHECKLIST-VERIFICACION.txt
+
+¿Cómo uso el logo PNG original?
+→ INSTRUCCIONES-LOGO.txt
+
+CONTENIDO DE MINDTERRA
+═══════════════════════
+
+SERVICIOS:
+- Psicología online y presencial
+- Coaching personal y profesional
+- Asesoramiento nutricional
+- Mindfulness y talleres
+- Programas para empresas
+
+UBICACIÓN: Valencia, España
+TELÉFONO: +34 600 000 000
+EMAIL: info@mindterra.com
+
+PLANES:
+- Gratuito: 0€
+- Premium: 30€/mes
+- Sesión online: 25€
+- Sesión presencial: 40€
+- Empresas: 100€+
+
+INFORMACIÓN TÉCNICA
+════════════════════════
+
+Tecnologías:
+- HTML5 semántico
+- CSS3 (Grid, Flexbox, Variables)
+- JavaScript ES6+
+
+Características:
+- Responsivo (4 breakpoints)
+- Accesible (WCAG AA)
+- Sin dependencias externas
+- Logo SVG incluido
+
+Tamaño total: ~81 KB
+Páginas: 5 HTML
+Líneas CSS: 650+
+Líneas JS: 100+
+
+SOPORTE RÁPIDO
+═══════════════════════
+
+Si algo no funciona:
+1. Recarga la página (Ctrl+Shift+R)
+2. Abre la consola (F12)
+3. Revisa si hay errores rojos
+4. Verifica la sintaxis HTML/CSS
+5. Comprueba que guardaste (Ctrl+S)
+
+Si necesitas ayuda:
+1. Lee la GUIA-EDICION.txt (errores comunes)
+2. Revisa CHECKLIST-VERIFICACION.txt
+3. Comprueba el MAPA-SITIO.txt
+
+═══════════════════════════════════════════════
+
+🎉 ¡AHORA SABES DÓNDE ENCONTRAR CADA COSA!
+
+Próximo paso: Abre GUIA-RAPIDA.txt o
+directamente abre index.html en tu navegador.
+
+¡Buena suerte con tu proyecto! 🚀
